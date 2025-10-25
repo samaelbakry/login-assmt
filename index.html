@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap file -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!-- main-stylesheet -->
+    <link rel="stylesheet" href="./CSS/main.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <section class="py-4 m-5 shadow-lg log-section">
+        <div class="container py-5 text-center">
+            <form action="">
+                <h1 class="fw-bold mb-5 display-4">Smart Login System</h1>
+                <input type="text" id="nameIn"
+                    class="form-control mb-3 w-75 position-relative start-50 translate-middle border-2 border-secondary"
+                    placeholder="Enter Your Name">
+                <input type="email" id="emailIn"
+                    class="form-control mb-3 w-75 position-relative start-50 translate-middle border-2 border-secondary "
+                    placeholder="Enter Your Email">
+                <input type="password" id="passIn"
+                    class="form-control mb-3 w-75 position-relative start-50 translate-middle border-2 border-secondary"
+                    placeholder="Enter Your Password">
+                    <p class="fw-bold text-danger d-none alertMsg text-success"></p>
+                    <button type="button" class="shadow rounded-2 p-2 fw-bold fs-5 text-white w-75 border-1 border-light loginBtn">login</button>
+                    <button type="button" class="shadow rounded-2 p-2 fw-bold fs-5 text-white w-75 border-1 border-light d-none signInBtn">sign in</button>
+                    <p class="fw-bold text-white m-4 d-none loginMsg">Don't have an account? <a href="" class="text-white sign-in">Login</a></p>
+                    <p class="fw-bold text-white m-4 signInMsg">Do you have already an account? <a href="" class="text-white log-in" onclick="signData()">Sign in</a></p>
+                </form>
+        </div>
+    </section>
+
+    <search class="py-5 d-none entered-section">
+        <header class="shadow py-2 mb-3"> 
+            <div class="container d-flex justify-content-between">
+                <h2 class="fw-bold text-white">SmartLogin</h2>
+            <button class="btn btn-outline-warning logOutBtn">Log-out</button>
+            </div>
+        </header>
+        <div class="container py-5">
+            <div class="position-relative start-50 translate-middle text-center text-capitalize my-5 py-5 shadow fw-bold">
+                <h1 class="display-4 fw-bold">welcome <span class="userName"></span></h1>
+            </div>
+        </div>
+    </search>
+
+
+
+    <script src="./JS/main.js"></script>
+</body>
+
+</html>

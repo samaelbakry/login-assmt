@@ -1,0 +1,16 @@
+body{
+    background-color: #07363e;
+}
+h1{
+    color: rgb(102, 202, 202);
+}
+.form-control{
+    background-color: #82b7c1;
+}
+.form-control:focus{
+    background-color:#82b7c1;
+    box-shadow: unset;
+}
+button{
+    background-color: rgb(102, 202, 202);
+}
